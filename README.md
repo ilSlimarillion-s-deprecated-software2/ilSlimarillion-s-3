@@ -293,6 +293,15 @@ Artículo 22
 Redacción dada por: Ley Nº 17.805 de 26/08/2004 artículo 1.
 Ver en esta norma, artículo: 45.
 
+Artículo 23
+   En todos los casos el autor conservará los derechos respecto de la edición independientemente de su producción. (*)
+(*)Notas:
+Redacción dada por: Ley Nº 17.805 de 26/08/2004 artículo 2.
+Ver en esta norma, artículo: 24.
+
+
+TEXTO ORIGINAL: Ley Nº 9.739 de 17/12/1937 artículo 23.
+
 TEXTO ORIGINAL: Ley Nº 9.739 de 17/12/1937 artículo 22.
 Artículo 23
    En todos los casos el autor conservará los derechos respecto de la edición independientemente de su producción. (*)
