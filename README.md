@@ -4,8 +4,24 @@ document.adoc
 Serif:400,400italic,700,700italMono
 MonoUbuntu+Mono:400" \
 document.adoc
+config.watchOptions
+config.devServer.static
+config.watchOptions = config.watchOptions || {
+    ignored: ["**/*.kt", "**/node_modules"]
+}
 
-
+if (config.devServer) {
+    config.devServer.static = config.devServer.static.map(file => {
+        if (typeof file === "string") {
+            return {
+                directory: file,
+                watch: false,
+            }
+        } else {
+            return file
+        }
+    })
+}
 ### esto-es-de-Gonzalo-no-de-ustedes-
 puro poop pop pop### [me ves pisar la tierra me ves proclamaromio]
 
